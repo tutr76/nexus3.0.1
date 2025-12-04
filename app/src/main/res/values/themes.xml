@@ -8,4 +8,9 @@
     </style>
 
     <style name="Theme.Nexus" parent="Base.Theme.Nexus" />
+
+    <style name="poisk" parent="Widget.AppCompat.SearchView">
+        <item name="android:background">@drawable/round</item>
+        <item name="android:fontFamily">@font/koulen</item>
+    </style>
 </resources>

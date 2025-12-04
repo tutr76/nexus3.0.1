@@ -15,26 +15,8 @@ class SecondActivity : AppCompatActivity() {
         setContentView(R.layout.activity_second)
 
 
-        findViewById<Button>(R.id.button).setOnClickListener {
-            val intent = Intent(this, ThirdActivity::class.java)
-            startActivity(intent)
-        }
 
 
-        findViewById<Button>(R.id.button78).setOnClickListener {
-            val intent = Intent(this, FourthActivity::class.java)
-            startActivity(intent)
-        }
-
-
-        findViewById<Button>(R.id.button79).setOnClickListener {
-            val intent = Intent(this, FiveActivity::class.java)
-            startActivity(intent)
-        }
-        findViewById<Button>(R.id.button89).setOnClickListener {
-            val intent = Intent(this, SixActivity::class.java)
-            startActivity(intent)
-        }
         findViewById<ImageButton>(R.id.imageButton2).setOnClickListener {
             val intent = Intent(this, SeventhActivity::class.java)
             startActivity(intent)
