@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+
+
+    <!-- Частично заполненная звезда -->
+    <item android:id="@android:id/secondaryProgress">
+        <bitmap
+            android:src="@drawable/ic_stars_fills"
+            android:tint="#FFEC8B" />
+    </item>
+
+    <!-- Заполненная звезда -->
+    <item android:id="@android:id/progress">
+        <bitmap
+            android:src="@drawable/ic_stars_fills"
+            android:tint="#FFEC8B" />
+    </item>
+</layer-list>
